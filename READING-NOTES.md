@@ -29,4 +29,6 @@
   - Hartemink 2001: comprehensive lists for obscuring variation
 + Questions:
   - What is "MAS 5.0 Statistical algorithm" by Affymetrix?
-  - 
+
+
+### [About Affymetrix ID](http://faculty.smu.edu/mmcgee/utswtalk.pdf)
