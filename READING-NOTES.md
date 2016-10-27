@@ -22,7 +22,7 @@
       - simpler than other two methods
       - Is the assumption of 'all probe intensities have the same distribution' valid?
   - traditional approaches
-    1. Scaling method (Affymetrix's approach)
+    1. Scaling method (Affymetrix's approach). [This](http://faculty.smu.edu/mmcgee/utswtalk.pdf#page=40) is readable
     2. non-linear method ([Schadt et al. 2001, 2002] approach)
 + "Baseline array" is the array having ["the median of the median intensities"](https://www.biostars.org/p/95275/)
 + Next paper:
