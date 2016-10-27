@@ -9,6 +9,21 @@
 ### [A comparison of normalization methods for high density oligonucleotide array data based on variance and bias](http://bioinformatics.oxfordjournals.org/content/19/2/185.long)
 + Super famous paper
 + proposes three normalization techniques and implements in library(affy). Points out drawbacks of two traditional normalization approaches.
+  - proposals
+    1. Cyclic loess
+      - based on MAplot [Dudoit et al. 2002]
+      - pairwise. time-consuming
+      - loess (LOcal regrESSion) 
+    2. Contrast based method
+      - faster than cyclic loess
+    3. Quantile normalization
+      - based on QQ-plot idea
+      - simpler than other two methods
+      - Is the assumption of 'all probe intensities have the same distribution' valid?
+  - traditional approaches
+    1. Scaling method (Affymetrix's approach)
+    2. non-linear method ([Schadt et al. 2001, 2002] approach)
++ "Baseline array" is the array having ["the median of the median intensities"](https://www.biostars.org/p/95275/)
 + Next paper:
   - Hartemink 2001: comprehensive lists for obscuring variation
 + Questions:
