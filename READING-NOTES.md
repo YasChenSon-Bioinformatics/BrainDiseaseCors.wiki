@@ -10,3 +10,8 @@
 + Super famous paper
 + "It is common to see non-linear relations between arrays and the standard normalization provided by Affymetrix does not perform well in these situations." (p.1)
 + "Software implementing all three of the complete data normalization methods is available as part of the R package Affy" (p.1)
++ Next paper:
+  - Hartemink 2001: comprehensive lists for obscuring variation
++ Questions:
+  - What is "MAS 5.0 Statistical algorithm" by Affymetrix?
+  - 
