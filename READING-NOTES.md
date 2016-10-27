@@ -8,8 +8,7 @@
 
 ### [A comparison of normalization methods for high density oligonucleotide array data based on variance and bias](http://bioinformatics.oxfordjournals.org/content/19/2/185.long)
 + Super famous paper
-+ "It is common to see non-linear relations between arrays and the standard normalization provided by Affymetrix does not perform well in these situations." (p.1)
-+ "Software implementing all three of the complete data normalization methods is available as part of the R package Affy" (p.1)
++ proposes three normalization techniques and implements in library(affy). Points out drawbacks of two traditional normalization approaches.
 + Next paper:
   - Hartemink 2001: comprehensive lists for obscuring variation
 + Questions:
