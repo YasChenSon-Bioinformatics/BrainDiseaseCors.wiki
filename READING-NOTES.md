@@ -29,6 +29,9 @@
   - Hartemink 2001: comprehensive lists for obscuring variation
 + Questions:
   - What is "MAS 5.0 Statistical algorithm" by Affymetrix?
+    + seems to contain scaling method
 
-
-### [About Affymetrix ID](http://faculty.smu.edu/mmcgee/utswtalk.pdf)
+### [Structure and Analysis of Affymetrix Microarrays](http://faculty.smu.edu/mmcgee/utswtalk.pdf)
++ Details of how raw fluorescence intensities are recorded
++ 11 - 20 probes <-> 1 gene / 1 probe set
++ 54,000 probe sets per chip
