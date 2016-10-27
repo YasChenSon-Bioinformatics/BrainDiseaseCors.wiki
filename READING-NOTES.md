@@ -2,7 +2,10 @@
 + description of library(AffyRNADegradation)
 
 ### [Estimating RNA-quality using GeneChip microarrays.](https://www.ncbi.nlm.nih.gov/pubmed/22583818)
-+ **Highly recommended to read**.
++ Still reading
 + pointed out drawbacks of *3'/5' control probes* (saturation) and *affyslope* (background hybridization)  
     "The screening of nearly three thousand public available GeneChip array data suggests that there is noticeable degradation effect in the majority data files and that 2% of the files were even so severely degraded that their worth was questionable." (p.2)
 
+### [A comparison of normalization methods for high density oligonucleotide array data based on variance and bias](http://bioinformatics.oxfordjournals.org/content/19/2/185.long)
++ Super famous paper
++ "It is common to see non-linear relations between arrays and the standard normalization provided by Affymetrix does not perform well in these situations." (p.1)
