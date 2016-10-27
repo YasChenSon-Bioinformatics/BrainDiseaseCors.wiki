@@ -12,6 +12,7 @@
   - proposals
     1. Cyclic loess
       - based on MAplot [Dudoit et al. 2002]
+        + MA plot is useful for comparing the expression values between two samples
       - pairwise. time-consuming
       - loess (LOcal regrESSion) 
     2. Contrast based method
