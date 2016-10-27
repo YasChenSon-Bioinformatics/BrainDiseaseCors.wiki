@@ -35,3 +35,7 @@
 + Details of how raw fluorescence intensities are recorded
 + 11 - 20 probes <-> 1 gene / 1 probe set
 + 54,000 probe sets per chip
+
+### [Iterative rank-order normalization of gene expression microarray data](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-153)
++ "Batch effects are as real as any biological signal, and are indistinguishable from biological signal without post-normalization interpretation of experiment-related metadata. As such, they are not suitable for removal by chip normalization methods."
++ "probeset summarization (an issue unique to Affymetrix arrays, where multiple probes for the same transcript are condensed into a single representative signal)"
