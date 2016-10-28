@@ -41,3 +41,6 @@
   - Implement as a C program routine [here](http://gene.moffitt.org/libaffy/)
 + "Batch effects are as real as any biological signal, and are indistinguishable from biological signal without post-normalization interpretation of experiment-related metadata. As such, they are not suitable for removal by chip normalization methods."
 + "probeset summarization (an issue unique to Affymetrix arrays, where multiple probes for the same transcript are condensed into a single representative signal)"
+
+### [Comparison Between Independently-Derived Microarray Datasets?](https://www.biostars.org/p/14850/)
++ Suggestion: Meta-analysis by [library(Rankprod)](http://www.bioconductor.org/packages/devel/bioc/html/RankProd.html)
