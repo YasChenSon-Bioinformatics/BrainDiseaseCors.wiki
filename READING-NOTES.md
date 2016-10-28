@@ -46,3 +46,4 @@
 + Suggestion: Meta-analysis by [library(Rankprod)](http://www.bioconductor.org/packages/devel/bioc/html/RankProd.html)
 
 ### [Affymatrix conversion database](https://www.bioconductor.org/packages/release/data/annotation/html/hgu133a.db.html)
+  + See [this](https://www.biostars.org/p/134042/)
