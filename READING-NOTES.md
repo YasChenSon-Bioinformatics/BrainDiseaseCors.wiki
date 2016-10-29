@@ -45,5 +45,4 @@
 ### [Comparison Between Independently-Derived Microarray Datasets?](https://www.biostars.org/p/14850/)
 + Suggestion: Meta-analysis by [library(Rankprod)](http://www.bioconductor.org/packages/devel/bioc/html/RankProd.html)
 
-### [Affymatrix conversion database](https://www.bioconductor.org/packages/release/data/annotation/html/hgu133a.db.html)
-  + See [this](https://www.biostars.org/p/134042/)
+### [Key Issues in Conducting a Meta-Analysis of Gene Expression Microarray Datasets](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050184#s7)
