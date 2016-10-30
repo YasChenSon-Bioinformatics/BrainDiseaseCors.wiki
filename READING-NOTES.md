@@ -60,5 +60,8 @@
 
 ### [A computationally fast variable importance test for random forests for high-dimensional data](https://epub.ub.uni-muenchen.de/25587/1/TR185.pdf)
 + **Permutation importance is found to be more reliable to Gini index.**
++ "The permutation variable importance measure – also referred to as the mean decrease in accuracy – reflects the average decrease in accuracy when destroying the association between a variable and the response by permuting the values of the variable."
 + Random Forest does not have natural cutoff, which hypothesis testing has
++ "It is clear that predictor variables whose importance score is negative or zero are likely to have no predictive ability. However, for the predictor variables with positive importance score it is difficult to say which importance scores are large enough so that it is unlikely that these have occurred by chance."
 + Random forests can deal with nonlinear effects and interactions. See Boulesteix et al. 2015
++ 
