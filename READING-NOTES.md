@@ -1,3 +1,5 @@
+# Normalization
+
 ### [AffyRNADegradation: control and correction of RNA quality effects in GeneChip expression data.](https://www.ncbi.nlm.nih.gov/pubmed/23097420)
 + description of library(AffyRNADegradation)
 
@@ -42,6 +44,8 @@
 + "Batch effects are as real as any biological signal, and are indistinguishable from biological signal without post-normalization interpretation of experiment-related metadata. As such, they are not suitable for removal by chip normalization methods."
 + "probeset summarization (an issue unique to Affymetrix arrays, where multiple probes for the same transcript are condensed into a single representative signal)"
 
+# Meta-Analysis
+
 ### [Comparison Between Independently-Derived Microarray Datasets?](https://www.biostars.org/p/14850/)
 + Suggestion: Meta-analysis by [library(Rankprod)](http://www.bioconductor.org/packages/devel/bioc/html/RankProd.html)
 
@@ -49,5 +53,10 @@
 + "Sometimes, a probe has insufficient information to be mapped to any GeneID, and we recommend omitting these from further analysis (Step 19). " 
 + "Simply averaging the expression profiles before proceeding is not desirable either, as different probe sequences have different binding affinity, giving rise to the problem of different measurement scales"
 
+# Random Forest
+
 ### [Gene selection and classification of microarray data using random forest](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-3)
 + 
+
+### [A computationally fast variable importance test for random forests for high-dimensional data](https://epub.ub.uni-muenchen.de/25587/1/TR185.pdf)
+"There are different importance measures for ranking predictor variables, the two most com- mon measures are the Gini importance and the permutation importance. The latter has been found to be more reliable than the Gini importance."
