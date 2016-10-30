@@ -48,3 +48,6 @@
 ### [Key Issues in Conducting a Meta-Analysis of Gene Expression Microarray Datasets](http://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050184#s7)
 + "Sometimes, a probe has insufficient information to be mapped to any GeneID, and we recommend omitting these from further analysis (Step 19). " 
 + "Simply averaging the expression profiles before proceeding is not desirable either, as different probe sequences have different binding affinity, giving rise to the problem of different measurement scales"
+
+### [Gene selection and classification of microarray data using random forest](http://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-7-3)
++ 
