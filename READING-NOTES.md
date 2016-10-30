@@ -59,6 +59,6 @@
 + 
 
 ### [A computationally fast variable importance test for random forests for high-dimensional data](https://epub.ub.uni-muenchen.de/25587/1/TR185.pdf)
-+ "There are different importance measures for ranking predictor variables, the two most com- mon measures are the Gini importance and the permutation importance. The latter has been found to be more reliable than the Gini importance."
-+ "A drawback of those variable importance measures is that there is no natural cutoff that can be used to discriminate between important and non-important variables. Several approaches, for example approaches based on hypothesis testing, have been developed for addressing this problem. "
-+ **"In contrast to many parametric methods, random forests can deal with nonlinear effects and it is often claimed that interactions are adequately taken into account"**
++ **Permutation importance is found to be more reliable to Gini index.**
++ Random Forest does not have natural cutoff, which hypothesis testing has
++ Random forests can deal with nonlinear effects and interactions. See Boulesteix et al. 2015
